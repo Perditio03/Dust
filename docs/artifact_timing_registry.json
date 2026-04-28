@@ -1,0 +1,2520 @@
+{
+  "card_count": 44,
+  "slot_count": 102,
+  "entries": [
+    {
+      "card_id": "001",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "雨切",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "001",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "雨切",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "raincut_move",
+      "slot": "right",
+      "timing_points": [
+        "damage_after"
+      ]
+    },
+    {
+      "card_id": "002",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "游龙",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "002",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "游龙",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "003",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "明镜",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "003",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "明镜",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "003",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "明镜",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "004",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "不详",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "004",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": true,
+      "name": "不详",
+      "needs_prompt": true,
+      "notes": [
+        "interaction:cancel",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous",
+        "attack_blocked"
+      ]
+    },
+    {
+      "card_id": "005",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "影掠",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "005",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "影掠",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "006",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "完杀",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "006",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "完杀",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "006",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "完杀",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "007",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "主宰",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "007",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "主宰",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "008",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "铁壁",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "turn_start"
+      ]
+    },
+    {
+      "card_id": "008",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "铁壁",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "009",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "孤王",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "interaction:cancel",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "009",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "孤王",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "009",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "孤王",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "interaction:cancel",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "01",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:zone",
+        "target:die"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "01",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "01",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "01",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "010",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "深红",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "010",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "深红",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "supply_after",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "011",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "顿悟",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid",
+        "attack_created"
+      ]
+    },
+    {
+      "card_id": "011",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "顿悟",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "012",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "魔女",
+      "needs_prompt": true,
+      "notes": [
+        "target:zone"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "012",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "魔女",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "012",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "魔女",
+      "needs_prompt": true,
+      "notes": [
+        "target:zone"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "013",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "鸣雷",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "013",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": true,
+      "name": "鸣雷",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous",
+        "reroll_end",
+        "attack_blocked"
+      ]
+    },
+    {
+      "card_id": "014",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": false,
+      "name": "惩戒",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "014",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": false,
+      "name": "惩戒",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "015",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "残响",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "015",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "残响",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "015",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "残响",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "016",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": true,
+      "name": "虚臾",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "016",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "虚臾",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "right",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "017",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "幽冥",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "reroll_end"
+      ]
+    },
+    {
+      "card_id": "017",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": true,
+      "name": "幽冥",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous",
+        "skill_declare",
+        "skill_cost_paid",
+        "damage_after",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "018",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "至黑",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare",
+        "damage_after"
+      ]
+    },
+    {
+      "card_id": "018",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "至黑",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "018",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "至黑",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare",
+        "damage_after"
+      ]
+    },
+    {
+      "card_id": "019",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "尘哀",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "damage_after"
+      ]
+    },
+    {
+      "card_id": "019",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "尘哀",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "right",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "02",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "02",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "02",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "interaction:cancel"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "02",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "020",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": true,
+      "name": "兽魂",
+      "needs_prompt": true,
+      "notes": [
+        "interaction:cancel"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "020",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": true,
+      "name": "兽魂",
+      "needs_prompt": true,
+      "notes": [
+        "interaction:cancel"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous",
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "021",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": true,
+      "name": "决意",
+      "needs_prompt": true,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "dust_rise_activate",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "021",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "决意",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "021",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "决意",
+      "needs_prompt": true,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "dust_rise_activate",
+        "ultimate_declare",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "022",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "死契",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "022",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "死契",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "choice",
+      "slot": "right",
+      "timing_points": [
+        "attack_declare"
+      ]
+    },
+    {
+      "card_id": "023",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "蛇蝎",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "023",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "蛇蝎",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "right",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "024",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "狂舞",
+      "needs_prompt": true,
+      "notes": [
+        "target:any_player",
+        "target:zone",
+        "target:die"
+      ],
+      "prompt_kind": "select_die_then_zone",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "024",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "狂舞",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "024",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "狂舞",
+      "needs_prompt": true,
+      "notes": [
+        "target:any_player",
+        "target:zone",
+        "target:die"
+      ],
+      "prompt_kind": "select_die_then_zone",
+      "slot": "ultimate",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "025",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "屠虎",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "025",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": true,
+      "name": "屠虎",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous",
+        "attack_blocked"
+      ]
+    },
+    {
+      "card_id": "026",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "哀歌",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "reroll_end"
+      ]
+    },
+    {
+      "card_id": "026",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "哀歌",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "027",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "寒光",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare",
+        "reroll_after",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "027",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "寒光",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "027",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "寒光",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "ultimate",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare",
+        "reroll_after",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "028",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": false,
+      "name": "天罚",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_activate",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "028",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": false,
+      "name": "天罚",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "dust_rise_activate",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "029",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "真言",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "supply_after"
+      ]
+    },
+    {
+      "card_id": "029",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": false,
+      "name": "真言",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "dust_rise_activate",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "03",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "03",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "03",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "03",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "030",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "救赎",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "030",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "救赎",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "030",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "救赎",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "031",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "恶兆",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "damage_after"
+      ]
+    },
+    {
+      "card_id": "031",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": false,
+      "name": "恶兆",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "032",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "梦魇",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "main_phase_end"
+      ]
+    },
+    {
+      "card_id": "032",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": true,
+      "name": "梦魇",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous",
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "033",
+      "effect_kind": "charge",
+      "group": "C",
+      "is_continuous": true,
+      "name": "凋零",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "dust_rise_charge",
+        "turn_end",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "033",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "凋零",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "033",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "凋零",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "dust_rise_charge",
+        "ultimate_declare",
+        "turn_end",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "034",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": true,
+      "name": "金刚",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "034",
+      "effect_kind": "activation",
+      "group": "C",
+      "is_continuous": false,
+      "name": "金刚",
+      "needs_prompt": true,
+      "notes": [
+        "interaction:cancel"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "035",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "千劫",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "main_phase_start"
+      ]
+    },
+    {
+      "card_id": "035",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "千劫",
+      "needs_prompt": true,
+      "notes": [
+        "target:any_player",
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "right",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "036",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "无相",
+      "needs_prompt": true,
+      "notes": [
+        "target:any_player",
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "036",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "无相",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "036",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "无相",
+      "needs_prompt": true,
+      "notes": [
+        "target:any_player",
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "select_die",
+      "slot": "ultimate",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "04",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "04",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "ultimate_declare",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "04",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "04",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "05",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "05",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "05",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "damage_after"
+      ]
+    },
+    {
+      "card_id": "05",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "06",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "06",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "06",
+      "effect_kind": "startup",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "choice",
+      "slot": "right",
+      "timing_points": [
+        "skill_declare",
+        "skill_cost_paid"
+      ]
+    },
+    {
+      "card_id": "06",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "07",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "07",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "07",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "07",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "08",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "08",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "turn_start"
+      ]
+    },
+    {
+      "card_id": "08",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "08",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "09",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "09",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "interaction:cancel"
+      ],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "09",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous",
+        "main_phase_end"
+      ]
+    },
+    {
+      "card_id": "09",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "ultimate_declare",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "10",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "10",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:zone",
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "10",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "10",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "11",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "11",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "11",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "11",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [
+        "interaction:cancel"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "continuous",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "12",
+      "effect_kind": "continuous",
+      "group": "C",
+      "is_continuous": true,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "heal_after"
+      ]
+    },
+    {
+      "card_id": "12",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "12",
+      "effect_kind": "trigger",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "damage_after"
+      ]
+    },
+    {
+      "card_id": "12",
+      "effect_kind": "ultimate",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "13",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:zone",
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "14",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "15",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "turn_start"
+      ]
+    },
+    {
+      "card_id": "16",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "17",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [
+        "target:zone",
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "18",
+      "effect_kind": "passive",
+      "group": "C",
+      "is_continuous": false,
+      "name": "",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "passive",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "A01",
+      "effect_kind": "ultimate",
+      "group": "A",
+      "is_continuous": false,
+      "name": "孤王",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "A01",
+      "effect_kind": "passive",
+      "group": "A",
+      "is_continuous": false,
+      "name": "孤王",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "A01",
+      "effect_kind": "ultimate",
+      "group": "A",
+      "is_continuous": false,
+      "name": "孤王",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare"
+      ]
+    },
+    {
+      "card_id": "A02",
+      "effect_kind": "continuous",
+      "group": "A",
+      "is_continuous": true,
+      "name": "深红",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "A02",
+      "effect_kind": "trigger",
+      "group": "A",
+      "is_continuous": false,
+      "name": "深红",
+      "needs_prompt": true,
+      "notes": [
+        "target:die",
+        "damage:true"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "supply_after"
+      ]
+    },
+    {
+      "card_id": "A03",
+      "effect_kind": "activation",
+      "group": "A",
+      "is_continuous": true,
+      "name": "金刚",
+      "needs_prompt": true,
+      "notes": [
+        "target:die"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "A03",
+      "effect_kind": "activation",
+      "group": "A",
+      "is_continuous": false,
+      "name": "金刚",
+      "needs_prompt": true,
+      "notes": [
+        "interaction:cancel"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "A04",
+      "effect_kind": "activation",
+      "group": "A",
+      "is_continuous": true,
+      "name": "兽魂",
+      "needs_prompt": true,
+      "notes": [
+        "interaction:cancel"
+      ],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "A04",
+      "effect_kind": "activation",
+      "group": "A",
+      "is_continuous": true,
+      "name": "兽魂",
+      "needs_prompt": true,
+      "notes": [
+        "interaction:cancel"
+      ],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous",
+        "dust_rise_activate"
+      ]
+    },
+    {
+      "card_id": "A05",
+      "effect_kind": "activation",
+      "group": "A",
+      "is_continuous": false,
+      "name": "天罚",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_activate",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "A05",
+      "effect_kind": "activation",
+      "group": "A",
+      "is_continuous": false,
+      "name": "天罚",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "dust_rise_activate",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "A06",
+      "effect_kind": "continuous",
+      "group": "A",
+      "is_continuous": true,
+      "name": "虚臾",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "continuous",
+        "damage_after"
+      ]
+    },
+    {
+      "card_id": "A06",
+      "effect_kind": "continuous",
+      "group": "A",
+      "is_continuous": true,
+      "name": "虚臾",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "A07",
+      "effect_kind": "ultimate",
+      "group": "A",
+      "is_continuous": false,
+      "name": "完杀",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "A07",
+      "effect_kind": "passive",
+      "group": "A",
+      "is_continuous": false,
+      "name": "完杀",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "continuous"
+      ]
+    },
+    {
+      "card_id": "A07",
+      "effect_kind": "ultimate",
+      "group": "A",
+      "is_continuous": false,
+      "name": "完杀",
+      "needs_prompt": false,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "ultimate",
+      "timing_points": [
+        "dust_rise_charge",
+        "ultimate_declare",
+        "turn_end"
+      ]
+    },
+    {
+      "card_id": "A08",
+      "effect_kind": "trigger",
+      "group": "A",
+      "is_continuous": false,
+      "name": "鸣雷",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "left",
+      "timing_points": [
+        "attack_created"
+      ]
+    },
+    {
+      "card_id": "A08",
+      "effect_kind": "trigger",
+      "group": "A",
+      "is_continuous": false,
+      "name": "鸣雷",
+      "needs_prompt": true,
+      "notes": [],
+      "prompt_kind": "",
+      "slot": "right",
+      "timing_points": [
+        "attack_blocked"
+      ]
+    }
+  ]
+}

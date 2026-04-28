@@ -1,0 +1,99 @@
+[gd_scene load_steps=2 format=3 uid="uid://bxb6a4v1x4v5h"]
+
+[ext_resource type="Script" path="res://Scripts/MainLobby.gd" id="1_lobb"]
+
+[node name="MainLobby" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lobb")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.1, 0.1, 0.1, 1)
+
+[node name="TitleLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 33.3
+offset_bottom = 100.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 48
+text = "尘起 DUST"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -133.4
+offset_top = -110.0
+offset_right = 133.4
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="HostButton" type="Button" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "创建房间"
+
+[node name="JoinButton" type="Button" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "加入房间"
+
+[node name="LeaveButton" type="Button" parent="VBoxContainer"]
+visible = false
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "退出房间"
+
+[node name="IPInput" type="LineEdit" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 33)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+placeholder_text = "输入主机 IP（留空则为 127.0.0.1）"
+alignment = 1
+
+[node name="PortInput" type="LineEdit" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 33)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+placeholder_text = "输入远端端口（留空则为 10246）"
+alignment = 1
+
+[node name="StatusLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.2
+offset_top = -80.0
+offset_right = 200.2
+offset_bottom = -13.3
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1

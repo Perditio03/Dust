@@ -1,0 +1,43 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="DustCardGame"
+run/main_scene="res://Scenes/MainLobby.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+CardCatalog="*res://Scripts/Autoloads/CardCatalog.gd"
+SkillLogic="*res://Scripts/Autoloads/SkillLogic.gd"
+NetworkManager="*res://Scripts/Autoloads/NetworkManager.gd"
+GameManager="*res://Scripts/Autoloads/GameManager.gd"
+CardDatabase="*res://Scripts/Autoloads/CardDatabase.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[network]
+
+config/use_webrtc=false
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.1, 0.05, 0.02, 1)
